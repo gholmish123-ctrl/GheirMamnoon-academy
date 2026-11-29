@@ -452,6 +452,15 @@ html.dark #mt-search, html.dark #mt-surah, html.dark #mt-assign-student, html.da
         html.dark #ramadan-chip { background: linear-gradient(135deg,#2a210c,#3a2d10); color: #f3d98b; border-color: #5f4a18; }
         @media (max-width: 768px) { html.ramadan body::before { width: 84px; height: 120px; opacity: .4; } }
     </style>
+
+    <!-- [Safwat CursorFix] شكل الماوس يبقى إيد (pointer) على كل حاجة بتتداس -->
+    <style>
+        button, a, [onclick], select, summary,
+        input[type="submit"], input[type="button"], input[type="checkbox"], input[type="radio"], input[type="file"],
+        label[for], [role="button"], .sg-head { cursor: pointer; }
+        .sg-head, [role="button"] { user-select: none; }
+        button:disabled, a[disabled], [onclick][disabled] { cursor: not-allowed; }
+    </style>
 </head>
 <body class="flex flex-col h-screen overflow-hidden text-slate-800">
 <!-- ==================== [Safwat Brand] هوية الأكاديمية — لأي إعادة تسمية عدّل سطور SAFWAT_BRAND بس ==================== -->

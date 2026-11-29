@@ -395,6 +395,15 @@
             .reveal-item { opacity: 1 !important; transform: none !important; animation: none !important; }
         }
     </style>
+
+    <!-- [Safwat CursorFix] شكل الماوس يبقى إيد (pointer) على كل حاجة بتتداس -->
+    <style>
+        button, a, [onclick], select, summary,
+        input[type="submit"], input[type="button"], input[type="checkbox"], input[type="radio"], input[type="file"],
+        label[for], [role="button"], .sg-head { cursor: pointer; }
+        .sg-head, [role="button"] { user-select: none; }
+        button:disabled, a[disabled], [onclick][disabled] { cursor: not-allowed; }
+    </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative selection:bg-[#D4AF37] selection:text-[#0A1424]">
 <!-- ==================== [Safwat Brand] هوية الأكاديمية — لأي إعادة تسمية عدّل سطور SAFWAT_BRAND بس ==================== -->
